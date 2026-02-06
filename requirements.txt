@@ -1,0 +1,7 @@
+python-binance
+python-dotenv
+requests
+streamlit
+# Streamlit is required only for running the web interface. The CLI can be used without it.
+pytest
+
